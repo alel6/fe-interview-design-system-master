@@ -1,0 +1,51 @@
+@import 'style/design-token.css';
+@import 'style/typography.css';
+
+:root {
+  --background: #fff;
+  --content: #222;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--content);
+  font-size: 2rem;
+  margin: 0;
+  min-height: 100vh;
+  padding: var(--spacing-s)
+}
+
+[role="tabpanel"] > div {
+  display: grid;
+  height: 400px;
+  gap: var(--spacing-s);
+  margin-top: var(--spacing-xl)
+}
+
+[role="tabpanel"] > div > span {
+  display: block;
+  background-color: var(--color-outline-hover);
+  border-radius: var(--radius-xs);
+}
+
+#panel1 > div {
+  grid-template-columns: auto auto;
+}
+
+#panel3 > div {
+  grid-template-columns: 30% 1fr;
+}
+
+#panel4 > div {
+  grid-template-rows: 100%;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+#panel5 > div {
+  grid-template-columns: 1fr 30%;
+}
+
+
+[role="tabpanel"][aria-hidden="true"] {
+  display: none;
+}

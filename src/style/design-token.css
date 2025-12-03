@@ -1,0 +1,53 @@
+:root {
+    /* Colors */
+    --color-black: #000;
+    --color-white: #fff;
+    --color-semantic-surface-neutral: #F1F1F7;
+    --color-semantic-surface-positive: #B1FFC7;
+    --color-semantic-surface-negative: #FFBFB1;
+    --color-primary:#1B2134;
+    --color-surface-deafult: transparent;
+    --color-surface-hover: #F6F6FA;
+    --color-surface-active: #F1F1F7;
+    --color-surface-focus: var(--color-surface-deafult);
+    --color-surface-inverse-default: var(--color-primary);
+    --color-surface-inverse-hover: #343A4E;
+    --color-surface-inverse-active: #585D71;
+    --color-surface-inverse-focus: var(--color-surface-inverse-default);
+    --color-outline: #D3D3DC;
+    --color-outline-hover: #C4C5CF;
+    --color-outline-inverse: var(--color-primary);
+    --color-focus-ring: var(--color-black);
+    --color-focus-ring-inverse: var(--color-primary);
+
+    /* Typography */
+    --font-family: 'Inter';
+    --font-size-s: 0.75rem; /* 12px */
+    --font-size-m: 0.875rem; /* 14px */
+    --font-weight-bold: 700;
+    --font-line-height-s: 150%;
+    --font-line-height-m: 150%;
+
+    /* Spacing */
+    --spacing-0: 0;
+    --spacing-4xs: 0.125rem;    /* 2px */
+    --spacing-3xs: 0.25rem;     /* 4px */
+    --spacing-2xs: 0.5rem;      /* 8px */
+    --spacing-xs: 0.75rem;      /* 12px */
+    --spacing-s: 1rem;          /* 16px */
+    --spacing-m: 1.25rem;       /* 20px */
+    --spacing-l: 1.5rem;        /* 24px */
+    --spacing-xl: 2rem;         /* 32px */
+    --spacing-2xl: 3rem;        /* 48px */
+
+    /* Radius */
+    --radius-3xs: var(--spacing-4xs);
+    --radius-2xs: var(--spacing-3xs);
+    --radius-xs: var(--spacing-2xs);
+    --radius-s: var(--spacing-xs);
+    --radius-m: var(--spacing-s);
+
+    /* Borders */
+    --stroke-size-m: 0.063rem;
+    --stroke-size-l: var(--spacing-4xs);
+}

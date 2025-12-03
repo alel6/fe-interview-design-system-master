@@ -1,0 +1,129 @@
+/* Pill */
+.tab {
+    --tab-height-mobile: 2.625rem;
+    --tab-height-desktop: 3.125rem;
+    --tab-radius: 6.25rem;
+
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2xs);
+    padding: 0 var(--spacing-xs);
+    height: var(--tab-height-mobile);
+    border-radius: var(--tab-radius);
+    color: var(--color-primary);
+    background-color: var(--color-surface-default);
+    border: var(--stroke-size-m) solid var(--color-outline);
+    margin-right: var(--spacing-2xs);
+}
+
+.tab:last-child {
+    margin-right: 0;
+}
+
+.tab:hover {
+    background-color: var(--color-surface-hover);
+    border-color: var(--color-outline-hover);
+}
+
+.tab:active {
+    background-color: var(--color-surface-active);
+    border-color: var(--color-outline);
+}
+
+.tab:focus-visible {
+    background-color: var(--color-surface-focus);
+    outline: var(--stroke-size-l) solid var(--color-focus-ring);
+    outline-offset: var(--spacing-4xs);
+}
+
+/* Pill Selected */
+
+.tab.selected {
+    color: var(--color-white);
+    background-color: var(--color-surface-inverse-default);
+    border-color: transparent;
+}
+
+.tab.selected:hover {
+    background-color: var(--color-surface-inverse-hover);
+}
+
+.tab.selected:active {
+    background-color: var(--color-surface-inverse-active);
+}
+
+.tab.selected:focus-visible {
+    background-color: var(--color-surface-inverse-focus);
+    outline-color: var(--color-focus-ring-inverse)
+}
+
+/* Underline */
+
+.tab.underline {
+    --underline-height: 0.188rem;
+
+    background-color: var(--color-surface-default);
+    padding: 0;
+    margin-right: var(--spacing-l);
+    position: relative;
+    border: none;
+}
+
+.tab.underline:last-child {
+    margin-right: var(--spacing-0);
+}
+
+.tab.underline::after {
+    content: '';
+    display: none;
+    width: 100%;
+    height: var(--underline-height);
+    border-radius: var(--radius-m);
+    position: absolute;
+    bottom: 0;
+}
+
+.tab.underline:hover::after {
+    display: block;
+    background-color: var(--color-outline-hover);
+}
+
+.tab.underline:hover::after,
+.tab.underline:active::after,
+.tab.underline:focus-visible::after {
+    display: block;
+    background-color: var(--color-outline-hover);
+}
+
+.tab.underline:focus-visible {
+    border-radius: var(--radius-3xs); /* spec radius + outline offset */
+}
+
+/* Underline Selected */
+
+.tab.underline.selected {
+    background-color: var(--color-surface-default);
+    color: var(--color-primary);
+}
+
+.tab.underline.selected::after,
+.tab.underline.selected:hover::after,
+.tab.underline.selected:active::after,
+.tab.underline.selected:focus-visible::after {
+    display: block;
+    background-color: var(--color-outline-inverse);
+}
+
+
+@media screen and (min-width: 48.063rem) {
+    .tab {
+        padding: 0 var(--spacing-s);
+        height: var(--tab-height-desktop);
+        margin-right: var(--spacing-xs);
+        cursor: pointer;
+    }
+
+    .tab.underline {
+        margin-right: var(--spacing-xl)
+    }
+}

@@ -1,0 +1,21 @@
+.tabBar {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    overflow-x: auto;
+    padding: var(--spacing-3xs);
+    margin: calc(var(--spacing-4xs) * -1)
+}
+
+.tabBar > button {
+    flex-shrink: 0
+}
+
+.tabBar::-webkit-scrollbar {
+  display: none;
+}
+
+.tabBar{
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
